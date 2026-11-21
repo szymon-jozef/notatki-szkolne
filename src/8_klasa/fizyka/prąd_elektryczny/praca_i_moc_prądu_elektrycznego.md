@@ -8,6 +8,7 @@ $$
 W &= U \cdot q \\
 W &= U \cdot I \cdot t \\
 P &= U \cdot I \\
+P &= R \cdot I^2
 \end{align}
 $$
 
