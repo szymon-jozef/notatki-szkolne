@@ -1,2 +1,2 @@
 # Odczytywanie wykresów
-- *bliźniaczo podobne do [czytania diagramów](#czytanie-diagramów)*
+- *bliźniaczo podobne do [czytania diagramów](./czytanie_diagramów.md)*
